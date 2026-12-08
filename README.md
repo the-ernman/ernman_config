@@ -80,7 +80,7 @@ Help, for when all of the above was somehow not enough:
 - Vim: restart Vim
 - Vi: restart vi (config: `~/.virc`)
 - Neovim: restart nvim (config: `~/.config/nvim/init.vim`)
-- omp: restart omp (config under `~/.omp/agent/`)
+- omp: restart omp (config under `~/.omp/agent/`), then `/orchestrate` toggles the orchestrator workflow
 - Ghostty: restart Ghostty, or press `cmd+shift+,` to reload (config: `~/.config/ghostty/config`)
 
 ## Idempotency

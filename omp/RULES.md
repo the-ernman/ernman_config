@@ -1,6 +1,8 @@
 # Sticky Rules
 
 - No emojis.
+- No em dashes.
+- No non-ASCII characters.
 - No Oxford commas.
 - No greetings, summaries, meta-commentary, or sign-offs.
 - No inline comments in code; code must be self-documenting.

@@ -1,7 +1,7 @@
 symbolPreset: unicode
 theme:
   dark: obsidian
-setupVersion: 2
+setupVersion: 3
 modelRoles:
   default: github-copilot/claude-sonnet-5.5:max
   task: github-copilot/claude-sonnet-5.5:high
@@ -138,10 +138,8 @@ lsp:
   formatOnWrite: true
   diagnosticsOnWrite: true
   diagnosticsOnEdit: true
-extensions:
-  []
-disabledExtensions:
-  []
+extensions: []
+disabledExtensions: []
 read:
   defaultLimit: 200
 tools:
@@ -157,12 +155,9 @@ skills:
   enablePiProject: true
   enableAgentsUser: true
   enableAgentsProject: true
-  customDirectories:
-    []
-  ignoredSkills:
-    []
-  includeSkills:
-    []
+  customDirectories: []
+  ignoredSkills: []
+  includeSkills: []
 compaction:
   enabled: true
   thresholdPercent: 85
@@ -213,3 +208,5 @@ isolation:
   backend: auto
 composer:
   shape: band
+dev:
+  autoqaConsent: granted

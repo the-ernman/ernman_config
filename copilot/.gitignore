@@ -2,3 +2,4 @@
 ide/
 config.json
 logs/
+session-state/
